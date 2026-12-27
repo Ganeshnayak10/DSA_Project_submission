@@ -1,66 +1,138 @@
- CampusFind – DSA Mini Project
+# CampusFind – Campus Lost and Found Management System
 
-CampusFind is a Flask-based Campus Lost and Found Management System developed as a Data Structures and Algorithms (DSA) mini project for Chanakya University.
-
- Live Website
-
-**Visit CampusFind:  
-https://dsa-project-submission.ethiodeploy.app/
-
-The application allows students to report lost or found items, explore reported belongings, search for items, view possible matches and manage claims.
-
- 🔗 Project Links
-
-- **Live Website:** :-https://dsa-project-submission.ethiodeploy.app/
-- **GitHub Repository:** https://github.com/Ganeshnayak10/DSA_Project_submission
-- **Source Code:** Available inside the `CampusFind` folder in this repository.
-- **Project Report:** `CampusFind/DSA Mini Project report.docx`
+**A Data Structures and Algorithms Mini Project**  
+**Chanakya University**
 
 ---
 
- 1. Project Objectives
+## Live Application
 
-- Provide a simple platform to report lost and found items.
-- Help users search for belongings using names and categories.
-- Suggest possible matches between lost and found items.
-- Demonstrate practical applications of Data Structures and Algorithms.
-- Compare the performance of searching and sorting algorithms.
+**Website:** https://dsa-project-submission.ethiodeploy.app/
 
- 2. Technologies Used
+**GitHub Repository:** https://github.com/Ganeshnayak10/DSA_Project_submission
 
-- **Python:** Main programming language.
-- **Flask:** Web application framework.
-- **SQLite:** Database management.
-- **HTML and CSS:** User interface.
-- **JavaScript:** Interactive search filtering.
-- **Pytest:** Automated testing.
-- **Gunicorn:** Python application server.
+CampusFind is deployed online and can be accessed using the website link above.
 
- 3. Data Structures and Algorithms Implemented
+---
 
-| Requirement | Implementation |
+## 1. Introduction
+
+CampusFind is a web-based Lost and Found Management System developed using Python and Flask as part of a Data Structures and Algorithms mini project.
+
+In a university campus, students may lose personal belongings such as identity cards, books, keys, water bottles, electronic devices and other accessories. Finding these belongings can be difficult when there is no centralized system to manage lost and found information.
+
+CampusFind provides a common platform where students can report lost or found items, explore reported belongings, search for specific items and identify possible matches.
+
+The project demonstrates the practical application of different data structures and algorithms in solving a real-world problem.
+
+## 2. Project Objectives
+
+- Develop a centralized Lost and Found Management System for a university campus.
+- Allow users to report lost and found belongings.
+- Provide searching functionality based on item names and categories.
+- Identify possible matches between lost and found records.
+- Manage pending item claims using appropriate data structures.
+- Implement different searching and sorting algorithms.
+- Compare the performance of algorithms using different input sizes.
+
+## 3. Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Python | Main programming language |
+| Flask | Backend web application framework |
+| SQLite | Database management |
+| HTML | Structure of web pages |
+| CSS | Styling and user interface |
+| JavaScript | Interactive search filtering |
+| Pytest | Automated testing |
+| Gunicorn | Application server |
+| EthioDeploy | Application hosting |
+
+## 4. Application Features
+
+| Feature | Description |
+|---|---|
+| Overview Dashboard | Displays the main dashboard and item information. |
+| Report Item | Allows users to report lost or found belongings. |
+| Explore Items | Displays available item records. |
+| Search | Searches records using item names and categories. |
+| Finding Matches | Suggests possible matches using item information. |
+| Claims Management | Supports reviewing and processing pending claims. |
+| Performance Insights | Displays performance comparisons of searching and sorting algorithms. |
+| Undo Latest Deletion | Restores the latest deleted item using a stack while the server process is running. |
+
+## 5. Data Structures and Algorithms Implemented
+
+The project uses different data structures and algorithms to manage records and perform operations efficiently.
+
+| Data Structure / Algorithm | Application |
 |---|---|
 | Linked List | Stores and traverses active item records. |
 | Linear Search | Searches item records by name and category. |
-| Hash Table | Supports lookup and category-based indexing, including collision handling. |
+| Hash Table | Supports item lookup and category-based indexing, including collision handling. |
 | Bubble Sort | Sorts item records and counts comparisons. |
 | Insertion Sort | Sorts item records and counts comparisons. |
-| Matching Algorithm | Finds and ranks possible lost-and-found matches. |
-| Queue | Processes pending claims using FIFO order. |
-| Stack | Supports undoing the latest deletion using LIFO order. |
-| Performance Analysis | Compares searching and sorting performance. |
+| Matching Algorithm | Identifies and ranks possible lost-and-found matches. |
+| Queue (FIFO) | Processes pending claims in first-in, first-out order. |
+| Stack (LIFO) | Supports undoing the latest deletion. |
 
-## 4. Main Application Features
+### 5.1 Complexity Analysis
 
-1. **Overview:** Displays the main dashboard and item information.
-2. **Report Item:** Allows users to report lost or found belongings.
-3. **Explore:** Displays available records and supports item searching.
-4. **Finding Matches:** Suggests possible matches using item names, categories, locations and dates.
-5. **Claims:** Supports reviewing pending item claims.
-6. **Insights:** Displays performance comparisons for searching and sorting algorithms.
-7. **Undo Latest Deletion:** Restores the most recently deleted item while the server process is running.
+The following table shows the standard theoretical time complexities of the implemented algorithms and data structures.
 
-## 5. Project Folder Structure
+| Algorithm / Operation | Best Case | Average Case | Worst Case |
+|---|---|---|---|
+| Linear Search | O(1) | O(n) | O(n) |
+| Hash Table Lookup | O(1) | O(1) | O(n) |
+| Bubble Sort (optimized) | O(n) | O(n²) | O(n²) |
+| Insertion Sort | O(n) | O(n²) | O(n²) |
+| Stack Push / Pop | O(1) | O(1) | O(1) |
+| Queue Enqueue / Dequeue | O(1) | O(1) | O(1) |
+
+*Note: Actual performance depends on the implementation, input data and execution environment.*
+
+## 6. Application Screenshots
+
+The following screenshots demonstrate the main pages and functionalities of the CampusFind application.
+
+### 6.1 Overview Dashboard
+
+Displays the main dashboard and available item information.
+
+### 6.2 Report Item
+
+Allows users to submit information about lost or found belongings.
+
+### 6.3 Explore Items
+
+Displays reported items and provides searching functionality.
+
+### 6.4 Claims Management
+
+Provides functionality for reviewing pending item claims.
+
+### 6.5 Performance Insights
+
+Displays comparisons of searching and sorting algorithms.
+
+### 6.6 Finding Matches
+
+Shows possible matches between lost and found records.
+
+### 6.7 Undo Latest Deletion
+
+Demonstrates the undo functionality implemented using a stack.
+
+### 6.8 Automated Test Results
+
+Displays the results of the automated test suite.
+
+The screenshots for all these pages are available in the `CampusFind/screenshots/` directory.
+
+## 7. Project Folder Structure
+
+The repository is organized into the following structure:
 
 ```text
 DSA_Project_submission/
@@ -68,6 +140,7 @@ DSA_Project_submission/
 ├── README.md
 │
 └── CampusFind/
+    │
     ├── app.py
     ├── database.py
     ├── seed_data.py
@@ -117,124 +190,159 @@ DSA_Project_submission/
         └── 08_test_results.png
 ```
 
- 6. Installation and Setup
+## 8. Installation and Setup
 
- Requirements
+Follow the instructions below to run CampusFind on a local Windows computer.
+
+### 8.1 Prerequisites
 
 - Python 3.10 or above.
 - pip package installer.
+- Git (optional).
 
-### Run on Windows PowerShell
+### 8.2 Clone the Repository
 
-Open the project directory and execute:
+Open PowerShell and execute:
+
+```bash
+git clone https://github.com/Ganeshnayak10/DSA_Project_submission.git
+```
+
+### 8.3 Navigate to the Project Directory
+
+```bash
+cd DSA_Project_submission/CampusFind
+```
+
+### 8.4 Create a Virtual Environment
 
 ```powershell
-cd CampusFind
 py -m venv .venv
+```
+
+### 8.5 Activate the Virtual Environment
+
+```powershell
 .venv\Scripts\Activate.ps1
+```
+
+### 8.6 Install Required Packages
+
+```bash
 pip install -r requirements.txt
+```
+
+### 8.7 Run the Application
+
+```bash
 python app.py
 ```
 
-Open the application in your browser:
+### 8.8 Open the Application
+
+Open a web browser and visit:
 
 http://127.0.0.1:5000
 
- 7. Running Automated Tests
+The CampusFind application will be available locally.
 
-Run the following command from the `CampusFind` directory:
+## 9. Automated Testing
 
-```powershell
+The project includes automated tests implemented using Pytest.
+
+To execute the tests, run the following command from the `CampusFind` directory:
+
+```bash
 python -m pytest -v
 ```
 
-The test suite checks:
+### Testing Coverage
 
-- Linked list insertion and traversal.
-- Hash table collision handling and updates.
-- Linear search with existing, duplicate and missing records.
+The test suite checks the following functionalities:
+
+- Linked List insertion and traversal.
+- Hash Table collision handling and updates.
+- Linear Search for existing, duplicate and missing records.
 - Bubble Sort and Insertion Sort.
-- Stack LIFO operations.
-- Queue FIFO operations.
+- Stack operations using LIFO order.
+- Queue operations using FIFO order.
 - Category-based item matching.
 - Web application report and edit pages.
 
-**Verified test result: 8 tests passed.**
+**Verified Test Result: 8 tests passed.**
 
-## 8. Performance Analysis
+The test result screenshot is available in:
 
-The application includes a Performance Insights page.
+`CampusFind/screenshots/08_test_results.png`
 
-It compares:
+## 10. Performance Analysis
+
+CampusFind includes a Performance Insights page to compare the performance of different searching and sorting algorithms.
+
+The implemented comparisons include:
 
 - Linear Search.
-- Hash Table lookup.
+- Hash Table Lookup.
 - Bubble Sort.
 - Insertion Sort.
 
-The performance page uses synthetic input sizes of 50, 100 and 500 records.
+The performance analysis uses synthetic datasets containing 50, 100 and 500 records.
 
-Results include execution time and comparison counts where applicable. Actual performance values depend on the computer and execution environment.
+The application displays execution times and comparison counts where applicable. The measured execution time may vary depending on the computer and execution environment.
 
-## 9. Important Project Notes
+## 11. Deployment Information
 
-- SQLite is used for item storage.
-- Pending claims are processed using FIFO order.
-- The undo stack is maintained in server memory and is cleared when the server restarts.
-- Performance values are generated using synthetic records.
-- The project is intended as an academic demonstration.
-- Authentication and additional security measures should be implemented before production use.
-- Hosted deployments should use persistent storage or a suitable hosted database to preserve records across redeployments.
+The CampusFind application is hosted using EthioDeploy.
 
-## 10. Deployment
-
-**Live deployment:**  
+**Live Website:**  
 https://dsa-project-submission.ethiodeploy.app/
 
-The project is deployed using EthioDeploy.
+**GitHub Repository:**  
+https://github.com/Ganeshnayak10/DSA_Project_submission
 
-The Gunicorn application start command is:
+The application uses Flask as its web framework and Gunicorn as its application server.
+
+The Gunicorn start command is:
 
 ```bash
 gunicorn app:app
 ```
 
-For hosted deployment, configure the application root directory as `CampusFind` and ensure the platform installs the dependencies from `requirements.txt`.
+The deployment uses the `CampusFind` project directory.
 
-Use a secure Flask secret key and configure persistent database storage where supported.
+For reliable hosted operation, persistent database storage should be configured where supported by the hosting platform.
 
-## 11. Screenshots
+## 12. Project Limitations
 
-The `screenshots` folder contains the following application screenshots:
+- The application is primarily designed for an academic campus demonstration.
+- User authentication and advanced authorization are not implemented.
+- Undo history is maintained in server memory and does not survive a server restart.
+- Database persistence on the hosted platform depends on its storage configuration.
+- Performance measurements may vary across different systems.
 
-1. Overview Dashboard
-2. Report Item Page
-3. Explore Page
-4. Claims Page
-5. Performance Insights
-6. Finding Matches
-7. Undo Latest Deletion
-8. Automated Test Results
+## 13. Future Enhancements
 
-## 12. GitHub Repository
+The following features can be considered for future development:
 
-The complete project source code is available here:
+- Student login and registration.
+- Administrator dashboard.
+- Email notifications for possible item matches.
+- Image-based item identification.
+- Advanced filtering by date, location and category.
+- Persistent claim history.
+- Improvements to the matching algorithm.
 
-https://github.com/Ganeshnayak10/DSA_Project_submission
+## 14. Project Report
 
-To download the project:
+The project report is included in the repository.
 
-1. Open the GitHub repository.
-2. Click the green **Code** button.
-3. Select **Download ZIP**.
-4. Extract the downloaded folder.
-5. Follow the installation instructions above.
+**Report File:** `CampusFind/DSA Mini Project report.docx`
 
----
+The report contains the project documentation, system design, data structures, algorithms, testing details and application screenshots.
 
-## Project Information
+## 15. Student and Project Details
 
-| Detail | Information |
+| Field | Details |
 |---|---|
 | Student Name | Ganesh Nayak |
 | Project Name | CampusFind |
@@ -247,3 +355,7 @@ To download the project:
 | Hosting Platform | EthioDeploy |
 
 ---
+
+**CampusFind – A Campus Lost and Found Management System**
+
+Developed as a Data Structures and Algorithms Mini Project for Chanakya University.
