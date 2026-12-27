@@ -354,8 +354,4 @@ The report contains the project documentation, system design, data structures, a
 | Testing Framework | Pytest |
 | Hosting Platform | EthioDeploy |
 
----
 
-**CampusFind – A Campus Lost and Found Management System**
-
-Developed as a Data Structures and Algorithms Mini Project for Chanakya University.
