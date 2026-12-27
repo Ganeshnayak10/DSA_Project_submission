@@ -1,0 +1,482 @@
+[
+  {
+    "name": "Samsung Galaxy",
+    "category": "Electronics",
+    "description": "Synthetic sample record 1 for demonstration and testing.",
+    "location": "Library",
+    "date": "2026-01-01",
+    "report_type": "lost"
+  },
+  {
+    "name": "Blue Water Bottle",
+    "category": "Books",
+    "description": "Synthetic sample record 2 for demonstration and testing.",
+    "location": "Cafeteria",
+    "date": "2026-02-02",
+    "report_type": "found"
+  },
+  {
+    "name": "Engineering Maths Book",
+    "category": "Stationery",
+    "description": "Synthetic sample record 3 for demonstration and testing.",
+    "location": "Block 2",
+    "date": "2026-03-03",
+    "report_type": "lost"
+  },
+  {
+    "name": "Black Wallet",
+    "category": "Keys",
+    "description": "Synthetic sample record 4 for demonstration and testing.",
+    "location": "Main Gate",
+    "date": "2026-04-04",
+    "report_type": "found"
+  },
+  {
+    "name": "USB Drive",
+    "category": "Bottle",
+    "description": "Synthetic sample record 5 for demonstration and testing.",
+    "location": "Sports Area",
+    "date": "2026-05-05",
+    "report_type": "lost"
+  },
+  {
+    "name": "Student ID Card",
+    "category": "Accessories",
+    "description": "Synthetic sample record 6 for demonstration and testing.",
+    "location": "Hostel",
+    "date": "2026-06-06",
+    "report_type": "found"
+  },
+  {
+    "name": "Wireless Earbuds",
+    "category": "Electronics",
+    "description": "Synthetic sample record 7 for demonstration and testing.",
+    "location": "Library",
+    "date": "2026-07-07",
+    "report_type": "lost"
+  },
+  {
+    "name": "Notebook",
+    "category": "Books",
+    "description": "Synthetic sample record 8 for demonstration and testing.",
+    "location": "Cafeteria",
+    "date": "2026-08-08",
+    "report_type": "found"
+  },
+  {
+    "name": "House Keys",
+    "category": "Stationery",
+    "description": "Synthetic sample record 9 for demonstration and testing.",
+    "location": "Block 2",
+    "date": "2026-09-09",
+    "report_type": "lost"
+  },
+  {
+    "name": "Scientific Calculator",
+    "category": "Keys",
+    "description": "Synthetic sample record 10 for demonstration and testing.",
+    "location": "Main Gate",
+    "date": "2026-10-10",
+    "report_type": "found"
+  },
+  {
+    "name": "Blue Water Bottle",
+    "category": "Bottle",
+    "description": "Synthetic sample record 11 for demonstration and testing.",
+    "location": "Sports Area",
+    "date": "2026-11-11",
+    "report_type": "lost"
+  },
+  {
+    "name": "Student ID Card",
+    "category": "Accessories",
+    "description": "Synthetic sample record 12 for demonstration and testing.",
+    "location": "Hostel",
+    "date": "2026-12-12",
+    "report_type": "found"
+  },
+  {
+    "name": "Samsung Galaxy",
+    "category": "Electronics",
+    "description": "Synthetic sample record 13 for demonstration and testing.",
+    "location": "Library",
+    "date": "2026-01-13",
+    "report_type": "lost"
+  },
+  {
+    "name": "Blue Water Bottle",
+    "category": "Books",
+    "description": "Synthetic sample record 14 for demonstration and testing.",
+    "location": "Cafeteria",
+    "date": "2026-02-14",
+    "report_type": "found"
+  },
+  {
+    "name": "Engineering Maths Book",
+    "category": "Stationery",
+    "description": "Synthetic sample record 15 for demonstration and testing.",
+    "location": "Block 2",
+    "date": "2026-03-15",
+    "report_type": "lost"
+  },
+  {
+    "name": "Black Wallet",
+    "category": "Keys",
+    "description": "Synthetic sample record 16 for demonstration and testing.",
+    "location": "Main Gate",
+    "date": "2026-04-16",
+    "report_type": "found"
+  },
+  {
+    "name": "USB Drive",
+    "category": "Bottle",
+    "description": "Synthetic sample record 17 for demonstration and testing.",
+    "location": "Sports Area",
+    "date": "2026-05-17",
+    "report_type": "lost"
+  },
+  {
+    "name": "Student ID Card",
+    "category": "Accessories",
+    "description": "Synthetic sample record 18 for demonstration and testing.",
+    "location": "Hostel",
+    "date": "2026-06-18",
+    "report_type": "found"
+  },
+  {
+    "name": "Wireless Earbuds",
+    "category": "Electronics",
+    "description": "Synthetic sample record 19 for demonstration and testing.",
+    "location": "Library",
+    "date": "2026-07-19",
+    "report_type": "lost"
+  },
+  {
+    "name": "Notebook",
+    "category": "Books",
+    "description": "Synthetic sample record 20 for demonstration and testing.",
+    "location": "Cafeteria",
+    "date": "2026-08-20",
+    "report_type": "found"
+  },
+  {
+    "name": "House Keys",
+    "category": "Stationery",
+    "description": "Synthetic sample record 21 for demonstration and testing.",
+    "location": "Block 2",
+    "date": "2026-09-21",
+    "report_type": "lost"
+  },
+  {
+    "name": "Scientific Calculator",
+    "category": "Keys",
+    "description": "Synthetic sample record 22 for demonstration and testing.",
+    "location": "Main Gate",
+    "date": "2026-10-22",
+    "report_type": "found"
+  },
+  {
+    "name": "Blue Water Bottle",
+    "category": "Bottle",
+    "description": "Synthetic sample record 23 for demonstration and testing.",
+    "location": "Sports Area",
+    "date": "2026-11-23",
+    "report_type": "lost"
+  },
+  {
+    "name": "Student ID Card",
+    "category": "Accessories",
+    "description": "Synthetic sample record 24 for demonstration and testing.",
+    "location": "Hostel",
+    "date": "2026-12-24",
+    "report_type": "found"
+  },
+  {
+    "name": "Samsung Galaxy",
+    "category": "Electronics",
+    "description": "Synthetic sample record 25 for demonstration and testing.",
+    "location": "Library",
+    "date": "2026-01-25",
+    "report_type": "lost"
+  },
+  {
+    "name": "Blue Water Bottle",
+    "category": "Books",
+    "description": "Synthetic sample record 26 for demonstration and testing.",
+    "location": "Cafeteria",
+    "date": "2026-02-26",
+    "report_type": "found"
+  },
+  {
+    "name": "Engineering Maths Book",
+    "category": "Stationery",
+    "description": "Synthetic sample record 27 for demonstration and testing.",
+    "location": "Block 2",
+    "date": "2026-03-27",
+    "report_type": "lost"
+  },
+  {
+    "name": "Black Wallet",
+    "category": "Keys",
+    "description": "Synthetic sample record 28 for demonstration and testing.",
+    "location": "Main Gate",
+    "date": "2026-04-01",
+    "report_type": "found"
+  },
+  {
+    "name": "USB Drive",
+    "category": "Bottle",
+    "description": "Synthetic sample record 29 for demonstration and testing.",
+    "location": "Sports Area",
+    "date": "2026-05-02",
+    "report_type": "lost"
+  },
+  {
+    "name": "Student ID Card",
+    "category": "Accessories",
+    "description": "Synthetic sample record 30 for demonstration and testing.",
+    "location": "Hostel",
+    "date": "2026-06-03",
+    "report_type": "found"
+  },
+  {
+    "name": "Wireless Earbuds",
+    "category": "Electronics",
+    "description": "Synthetic sample record 31 for demonstration and testing.",
+    "location": "Library",
+    "date": "2026-07-04",
+    "report_type": "lost"
+  },
+  {
+    "name": "Notebook",
+    "category": "Books",
+    "description": "Synthetic sample record 32 for demonstration and testing.",
+    "location": "Cafeteria",
+    "date": "2026-08-05",
+    "report_type": "found"
+  },
+  {
+    "name": "House Keys",
+    "category": "Stationery",
+    "description": "Synthetic sample record 33 for demonstration and testing.",
+    "location": "Block 2",
+    "date": "2026-09-06",
+    "report_type": "lost"
+  },
+  {
+    "name": "Scientific Calculator",
+    "category": "Keys",
+    "description": "Synthetic sample record 34 for demonstration and testing.",
+    "location": "Main Gate",
+    "date": "2026-10-07",
+    "report_type": "found"
+  },
+  {
+    "name": "Blue Water Bottle",
+    "category": "Bottle",
+    "description": "Synthetic sample record 35 for demonstration and testing.",
+    "location": "Sports Area",
+    "date": "2026-11-08",
+    "report_type": "lost"
+  },
+  {
+    "name": "Student ID Card",
+    "category": "Accessories",
+    "description": "Synthetic sample record 36 for demonstration and testing.",
+    "location": "Hostel",
+    "date": "2026-12-09",
+    "report_type": "found"
+  },
+  {
+    "name": "Samsung Galaxy",
+    "category": "Electronics",
+    "description": "Synthetic sample record 37 for demonstration and testing.",
+    "location": "Library",
+    "date": "2026-01-10",
+    "report_type": "lost"
+  },
+  {
+    "name": "Blue Water Bottle",
+    "category": "Books",
+    "description": "Synthetic sample record 38 for demonstration and testing.",
+    "location": "Cafeteria",
+    "date": "2026-02-11",
+    "report_type": "found"
+  },
+  {
+    "name": "Engineering Maths Book",
+    "category": "Stationery",
+    "description": "Synthetic sample record 39 for demonstration and testing.",
+    "location": "Block 2",
+    "date": "2026-03-12",
+    "report_type": "lost"
+  },
+  {
+    "name": "Black Wallet",
+    "category": "Keys",
+    "description": "Synthetic sample record 40 for demonstration and testing.",
+    "location": "Main Gate",
+    "date": "2026-04-13",
+    "report_type": "found"
+  },
+  {
+    "name": "USB Drive",
+    "category": "Bottle",
+    "description": "Synthetic sample record 41 for demonstration and testing.",
+    "location": "Sports Area",
+    "date": "2026-05-14",
+    "report_type": "lost"
+  },
+  {
+    "name": "Student ID Card",
+    "category": "Accessories",
+    "description": "Synthetic sample record 42 for demonstration and testing.",
+    "location": "Hostel",
+    "date": "2026-06-15",
+    "report_type": "found"
+  },
+  {
+    "name": "Wireless Earbuds",
+    "category": "Electronics",
+    "description": "Synthetic sample record 43 for demonstration and testing.",
+    "location": "Library",
+    "date": "2026-07-16",
+    "report_type": "lost"
+  },
+  {
+    "name": "Notebook",
+    "category": "Books",
+    "description": "Synthetic sample record 44 for demonstration and testing.",
+    "location": "Cafeteria",
+    "date": "2026-08-17",
+    "report_type": "found"
+  },
+  {
+    "name": "House Keys",
+    "category": "Stationery",
+    "description": "Synthetic sample record 45 for demonstration and testing.",
+    "location": "Block 2",
+    "date": "2026-09-18",
+    "report_type": "lost"
+  },
+  {
+    "name": "Scientific Calculator",
+    "category": "Keys",
+    "description": "Synthetic sample record 46 for demonstration and testing.",
+    "location": "Main Gate",
+    "date": "2026-10-19",
+    "report_type": "found"
+  },
+  {
+    "name": "Blue Water Bottle",
+    "category": "Bottle",
+    "description": "Synthetic sample record 47 for demonstration and testing.",
+    "location": "Sports Area",
+    "date": "2026-11-20",
+    "report_type": "lost"
+  },
+  {
+    "name": "Student ID Card",
+    "category": "Accessories",
+    "description": "Synthetic sample record 48 for demonstration and testing.",
+    "location": "Hostel",
+    "date": "2026-12-21",
+    "report_type": "found"
+  },
+  {
+    "name": "Samsung Galaxy",
+    "category": "Electronics",
+    "description": "Synthetic sample record 49 for demonstration and testing.",
+    "location": "Library",
+    "date": "2026-01-22",
+    "report_type": "lost"
+  },
+  {
+    "name": "Blue Water Bottle",
+    "category": "Books",
+    "description": "Synthetic sample record 50 for demonstration and testing.",
+    "location": "Cafeteria",
+    "date": "2026-02-23",
+    "report_type": "found"
+  },
+  {
+    "name": "Engineering Maths Book",
+    "category": "Stationery",
+    "description": "Synthetic sample record 51 for demonstration and testing.",
+    "location": "Block 2",
+    "date": "2026-03-24",
+    "report_type": "lost"
+  },
+  {
+    "name": "Black Wallet",
+    "category": "Keys",
+    "description": "Synthetic sample record 52 for demonstration and testing.",
+    "location": "Main Gate",
+    "date": "2026-04-25",
+    "report_type": "found"
+  },
+  {
+    "name": "USB Drive",
+    "category": "Bottle",
+    "description": "Synthetic sample record 53 for demonstration and testing.",
+    "location": "Sports Area",
+    "date": "2026-05-26",
+    "report_type": "lost"
+  },
+  {
+    "name": "Student ID Card",
+    "category": "Accessories",
+    "description": "Synthetic sample record 54 for demonstration and testing.",
+    "location": "Hostel",
+    "date": "2026-06-27",
+    "report_type": "found"
+  },
+  {
+    "name": "Wireless Earbuds",
+    "category": "Electronics",
+    "description": "Synthetic sample record 55 for demonstration and testing.",
+    "location": "Library",
+    "date": "2026-07-01",
+    "report_type": "lost"
+  },
+  {
+    "name": "Notebook",
+    "category": "Books",
+    "description": "Synthetic sample record 56 for demonstration and testing.",
+    "location": "Cafeteria",
+    "date": "2026-08-02",
+    "report_type": "found"
+  },
+  {
+    "name": "House Keys",
+    "category": "Stationery",
+    "description": "Synthetic sample record 57 for demonstration and testing.",
+    "location": "Block 2",
+    "date": "2026-09-03",
+    "report_type": "lost"
+  },
+  {
+    "name": "Scientific Calculator",
+    "category": "Keys",
+    "description": "Synthetic sample record 58 for demonstration and testing.",
+    "location": "Main Gate",
+    "date": "2026-10-04",
+    "report_type": "found"
+  },
+  {
+    "name": "Blue Water Bottle",
+    "category": "Bottle",
+    "description": "Synthetic sample record 59 for demonstration and testing.",
+    "location": "Sports Area",
+    "date": "2026-11-05",
+    "report_type": "lost"
+  },
+  {
+    "name": "Student ID Card",
+    "category": "Accessories",
+    "description": "Synthetic sample record 60 for demonstration and testing.",
+    "location": "Hostel",
+    "date": "2026-12-06",
+    "report_type": "found"
+  }
+]

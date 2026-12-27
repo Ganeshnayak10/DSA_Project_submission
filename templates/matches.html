@@ -1,0 +1,100 @@
+{% extends "base.html" %}
+{% block content %}
+
+<section class="page-intro">
+    <p class="eyebrow">MATCH ENGINE / HASH INDEX</p>
+    <h1>Finding Matches</h1>
+
+    {% if target %}
+    <p>Possible found items for lost report:
+        <b>{{ target.name }}</b>
+    </p>
+    {% else %}
+    <p>Record not found.</p>
+    {% endif %}
+</section>
+
+{% if target and target.report_type == 'lost' %}
+
+<div class="panel" style="margin:20px 0;">
+    <input
+        type="text"
+        id="matchSearch"
+        placeholder="Search by item name, category or location..."
+        oninput="filterMatches()"
+        style="width:100%;padding:12px;"
+    >
+</div>
+
+<div class="cards" id="matchCards">
+
+    {% for result in matches %}
+    <article class="item match-card">
+        <span class="tag found">POSSIBLE FOUND ITEM</span>
+
+        <h3>{{ result.item.name }}</h3>
+        <p>{{ result.item.description }}</p>
+
+        <div class="meta">
+            {{ result.item.category }} ·
+            {{ result.item.location }} ·
+            {{ result.item.date }}
+        </div>
+
+        <p class="reason">
+            Suggested because: {{ result.reasons|join(' · ') }}
+        </p>
+    </article>
+    {% else %}
+    <p class="empty" id="noMatches">
+        No possible matches found.
+    </p>
+    {% endfor %}
+
+</div>
+
+<p id="noSearchResults" class="empty" style="display:none;">
+    No matching items found. Try another keyword.
+</p>
+
+<p class="disclaimer">
+    A suggested match is not proof of ownership.
+    A reviewer must verify every claim before an item is marked returned.
+</p>
+
+<script>
+function filterMatches() {
+    const searchText = document
+        .getElementById("matchSearch")
+        .value.toLowerCase().trim();
+
+    const cards = document.querySelectorAll(".match-card");
+    let visibleCount = 0;
+
+    cards.forEach(function(card) {
+        const cardText = card.innerText.toLowerCase();
+        const isMatch = cardText.includes(searchText);
+
+        card.style.display = isMatch ? "" : "none";
+
+        if (isMatch) {
+            visibleCount++;
+        }
+    });
+
+    const noResults = document.getElementById("noSearchResults");
+
+    noResults.style.display =
+        cards.length > 0 && visibleCount === 0 ? "block" : "none";
+}
+</script>
+
+{% elif target %}
+
+<p class="empty">
+    Match suggestions are generated from lost reports.
+</p>
+
+{% endif %}
+
+{% endblock %}
