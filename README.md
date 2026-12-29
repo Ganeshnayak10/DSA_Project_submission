@@ -7,7 +7,7 @@
 
 ## Live Application
 
-**Website:** https://dsa-project-submission.ethiodeploy.app/
+**Website:** https://dsa-project-submission-1.onrender.com/
 
 **GitHub Repository:** https://github.com/Ganeshnayak10/DSA_Project_submission
 
