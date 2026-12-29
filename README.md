@@ -295,7 +295,7 @@ The application displays execution times and comparison counts where applicable.
 The CampusFind application is hosted using EthioDeploy.
 
 **Live Website:**  
-https://dsa-project-submission.ethiodeploy.app/
+https://dsa-project-submission-1.onrender.com/
 
 **GitHub Repository:**  
 https://github.com/Ganeshnayak10/DSA_Project_submission
